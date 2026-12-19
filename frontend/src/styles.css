@@ -24,7 +24,7 @@ body {
 }
 
 .control-panel {
-  width: min(720px, calc(100% - 40px));
+  width: min(920px, calc(100% - 40px));
   padding: 48px;
   border: 1px solid rgba(156, 201, 241, 0.16);
   border-radius: 24px;
@@ -98,3 +98,94 @@ h1 {
 }
 
 .phase strong { color: #bac9d6; }
+
+.agents-section {
+  margin-top: 36px;
+}
+
+.agents-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.agents-heading h2 {
+  margin: 8px 0 0;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.execution-note {
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 195, 106, 0.3);
+  border-radius: 999px;
+  color: #ffc36a;
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.agent-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(156, 201, 241, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.agent-card-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.agent-card h3 {
+  margin: 0;
+  font-size: 0.96rem;
+}
+
+.agent-card-heading span {
+  color: #72d4ff;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+}
+
+.agent-card p,
+.agents-message {
+  color: #9db3c8;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.capabilities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.capabilities span {
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: rgba(114, 212, 255, 0.08);
+  color: #a9c5d9;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 640px) {
+  .control-panel {
+    padding: 28px 20px;
+  }
+
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+}
